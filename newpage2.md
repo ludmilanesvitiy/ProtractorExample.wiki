@@ -1,1 +1,1 @@
-![](https://github.com/valor-software/ngx-bootstrap/raw/development/docs/spec/accordion/svg/mermaid-basic-usecase.svg?sanitize=true)
+1
